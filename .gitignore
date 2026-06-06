@@ -1,0 +1,9 @@
+bin/
+obj/
+.dotnet-home/
+.nuget-packages/
+.appdata/
+dist/haokan-native/Data/
+dist/haokan-native/Logs/
+dist/haokan-native/*.pdb
+*.zip
